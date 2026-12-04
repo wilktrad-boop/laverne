@@ -16,12 +16,6 @@ const links = [
   { name: "Contact", href: "/contact" },
 ];
 
-const partners = [
-  { name: "Vincent Construction", href: "https://vincent-construction.fr/" },
-  { name: "Mil & Un Services", href: "https://www.mil-et-un-services.fr/" },
-  { name: "Adoucisseur France", href: "https://adoucisseur-france.eu/" },
-  { name: "Valence Adoucisseur", href: "https://valence-adoucisseur.fr/" },
-];
 
 export default function Footer() {
   return (
@@ -81,27 +75,7 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Partners */}
-        <div className="mt-10 pt-6 border-t border-green-800">
-          <p className="text-sm font-heading font-semibold text-green-300 mb-2">
-            Partenaires recommandés
-          </p>
-          <div className="flex flex-wrap gap-x-4 gap-y-1">
-            {partners.map((partner) => (
-              <a
-                key={partner.href}
-                href={partner.href}
-                target="_blank"
-                rel="noopener"
-                className="text-sm text-green-400 hover:text-white transition-colors"
-              >
-                {partner.name} ↗
-              </a>
-            ))}
-          </div>
-        </div>
-
-        <div className="mt-6 pt-6 border-t border-green-800 text-center text-sm text-green-400">
+        <div className="mt-10 pt-6 border-t border-green-800 text-center text-sm text-green-400">
           <p>
             &copy; {new Date().getFullYear()} agencelavernepaysagistes.fr — Tous
             droits réservés

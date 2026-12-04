@@ -13,6 +13,16 @@ const nextConfig: NextConfig = {
         destination: "/a-propos",
         permanent: true,
       },
+      {
+        source: "/blog/tybox-117-probleme",
+        destination: "/energie-isolation",
+        permanent: true,
+      },
+      {
+        source: "/blog/eau-ecarlate-introuvable",
+        destination: "/travaux-renovation",
+        permanent: true,
+      },
     ];
   },
 };
