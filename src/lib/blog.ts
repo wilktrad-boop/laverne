@@ -8,10 +8,30 @@ export interface Post {
   slug: string;
   title: string;
   excerpt: string;
+  /** Meta description; falls back to the excerpt when absent. */
+  description?: string;
   date: string;
+  /** Date of the last substantial update (YYYY-MM-DD), if any. */
+  updated?: string;
   category: string;
   image?: string;
   content: string;
+}
+
+function parsePost(slug: string, fileContent: string): Post {
+  const { data, content } = matter(fileContent);
+
+  return {
+    slug,
+    title: data.title || slug,
+    excerpt: data.excerpt || "",
+    description: data.description || undefined,
+    date: data.date || "2025-01-01",
+    updated: data.updated || undefined,
+    category: data.category || "Général",
+    image: data.image || undefined,
+    content,
+  };
 }
 
 export function getAllPosts(): Post[] {
@@ -23,17 +43,7 @@ export function getAllPosts(): Post[] {
     const slug = filename.replace(/\.mdx$/, "");
     const filePath = path.join(contentDir, filename);
     const fileContent = fs.readFileSync(filePath, "utf-8");
-    const { data, content } = matter(fileContent);
-
-    return {
-      slug,
-      title: data.title || slug,
-      excerpt: data.excerpt || "",
-      date: data.date || "2025-01-01",
-      category: data.category || "Général",
-      image: data.image || undefined,
-      content,
-    };
+    return parsePost(slug, fileContent);
   });
 
   return posts.sort(
@@ -45,18 +55,7 @@ export function getPostBySlug(slug: string): Post | null {
   const filePath = path.join(contentDir, `${slug}.mdx`);
   if (!fs.existsSync(filePath)) return null;
 
-  const fileContent = fs.readFileSync(filePath, "utf-8");
-  const { data, content } = matter(fileContent);
-
-  return {
-    slug,
-    title: data.title || slug,
-    excerpt: data.excerpt || "",
-    date: data.date || "2025-01-01",
-    category: data.category || "Général",
-    image: data.image || undefined,
-    content,
-  };
+  return parsePost(slug, fs.readFileSync(filePath, "utf-8"));
 }
 
 export function getPostsByCategory(category: string): Post[] {
