@@ -125,7 +125,7 @@ function getResult(answers: number[]): Result {
         "Couleurs, mobilier, ambiance… Vous avez envie de changement. Découvrez nos inspirations déco.",
       category: { label: "Décoration intérieure", href: "/decoration-interieure", icon: "🎨" },
       articles: [
-        { label: "Idées déco salon : tendances 2026", href: "/blog/idees-deco-salon" },
+        { label: "Idées déco salon : tendances durables", href: "/blog/idees-deco-salon" },
         { label: "Décoration murale : 15 idées originales", href: "/blog/decoration-murale-salon" },
         { label: "Rénover sa salle de bain petit budget", href: "/blog/renover-salle-de-bain-budget" },
       ],

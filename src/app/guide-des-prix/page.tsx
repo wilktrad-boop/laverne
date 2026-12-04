@@ -3,9 +3,9 @@ import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 
 export const metadata: Metadata = {
-  title: "Guide des prix travaux & aménagement 2026",
+  title: "Guide des prix travaux & aménagement 2026-2027",
   description:
-    "Estimez le budget de vos travaux : prix au m² pour terrasse, clôture, isolation, salle de bain, peinture et plus. Tarifs indicatifs actualisés en 2026.",
+    "Estimez le budget de vos travaux : prix au m² pour terrasse, clôture, isolation, salle de bain, peinture et plus. Tarifs indicatifs actualisés en décembre 2026.",
   alternates: { canonical: "/guide-des-prix" },
 };
 
@@ -76,7 +76,7 @@ export default function GuidePrix() {
             </h1>
             <p className="mt-4 text-lg text-gray-600 leading-relaxed">
               Estimez le budget de vos projets grâce à nos fourchettes de prix
-              indicatives, actualisées en 2026. Les tarifs varient selon la
+              indicatives, actualisées en décembre 2026. Les tarifs varient selon la
               région, les matériaux choisis et la complexité du chantier.
             </p>
           </div>
@@ -146,7 +146,7 @@ export default function GuidePrix() {
             <h2>Comment utiliser ce guide des prix ?</h2>
             <p>
               Ces tarifs sont des fourchettes indicatives basées sur les prix
-              moyens constatés en France métropolitaine en 2026. Le prix final
+              moyens constatés en France métropolitaine fin 2026. Le prix final
               de vos travaux dépendra de plusieurs facteurs :
             </p>
             <ul>
