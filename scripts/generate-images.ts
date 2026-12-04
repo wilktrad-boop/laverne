@@ -247,6 +247,39 @@ const tasks: ImageTask[] = [
     width: 1024,
     height: 576,
   },
+  // New articles — December 2026 (cluster taille + plantation)
+  {
+    key: "blog-taille-pommier",
+    prompt:
+      "Gardener pruning a bare apple tree in late winter with sharp loppers, French orchard, leafless branches with visible fruit spurs, frosty grass, soft overcast morning light, professional gardening photography, 8k",
+    outputPath: "public/images/blog/taille-pommier.webp",
+    width: 1024,
+    height: 576,
+  },
+  {
+    key: "blog-taille-rosiers",
+    prompt:
+      "Close-up of gloved hands pruning a rose bush with bypass secateurs in early spring, cut just above an outward-facing bud, short pruned canes, mulched garden bed, French garden, soft natural daylight, professional gardening photography, 8k",
+    outputPath: "public/images/blog/taille-rosiers.webp",
+    width: 1024,
+    height: 576,
+  },
+  {
+    key: "blog-taille-hortensia",
+    prompt:
+      "Hydrangea macrophylla shrub in early spring with dried brown flower heads from last year, gardener's hand with secateurs cutting a faded flower head just above a pair of fat green buds, French garden, soft daylight, professional gardening photography, 8k",
+    outputPath: "public/images/blog/taille-hortensia.webp",
+    width: 1024,
+    height: 576,
+  },
+  {
+    key: "blog-planter-haie",
+    prompt:
+      "Young mixed hedge being planted in a French countryside garden in autumn, bare-root shrubs in a staggered double row, freshly dug soil, straw mulch, spade and watering can, soft golden light, professional landscape photography, 8k",
+    outputPath: "public/images/blog/planter-haie.webp",
+    width: 1024,
+    height: 576,
+  },
 ];
 
 async function downloadImage(url: string, outputPath: string): Promise<void> {
