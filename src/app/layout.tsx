@@ -46,8 +46,8 @@ export default function RootLayout({
     <html lang="fr" className={`${montserrat.variable} ${lora.variable}`}>
       <head>
         <script
-          src="https://app.rybbit.io/api/script.js"
-          data-site-id="adc41be6a12e"
+          src="https://mesure.timevo.io/api/script.js"
+          data-site-id="d3c2754a437c"
           defer
         />
       </head>
